@@ -1,0 +1,38 @@
+=== Resultados para Vetor 1 (aleatório) ===
+Algoritmo            | Trocas     | Iterações 
+-----------------------------------------------
+Comb Sort            | 33         | 95
+Gnome Sort           | 42         | 128
+Bucket Sort          | 19         | 81
+Bubble Sort (Flag)   | 47         | 190
+Selection Sort       | 19         | 190
+Cocktail Sort        | 45         | 175
+
+Melhor em trocas: Bucket Sort
+Melhor em iterações: Bucket Sort
+
+=== Resultados para Vetor 2 (ordenado) ===
+Algoritmo            | Trocas     | Iterações 
+-----------------------------------------------
+Comb Sort            | 0          | 19
+Gnome Sort           | 0          | 20
+Bucket Sort          | 0          | 40
+Bubble Sort (Flag)   | 0          | 19
+Selection Sort       | 0          | 190
+Cocktail Sort        | 0          | 38
+
+Melhor em trocas: Comb Sort
+Melhor em iterações: Comb Sort
+
+=== Resultados para Vetor 3 (invertido) ===
+Algoritmo            | Trocas     | Iterações 
+-----------------------------------------------
+Comb Sort            | 70         | 180
+Gnome Sort           | 95         | 380
+Bucket Sort          | 25         | 140
+Bubble Sort (Flag)   | 95         | 190
+Selection Sort       | 19         | 190
+Cocktail Sort        | 95         | 185
+
+Melhor em trocas: Selection Sort
+Melhor em iterações: Bucket Sort
